@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin — Envíos a Flo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Envíos del formulario 🗂️</h1>
+      <p>
+        <a class="btn btn-outline" href="index.html">← Volver al inicio</a>
+      </p>
+    </div>
+  </header>
+
+  <section class="container">
+    <div style="display:flex; gap:10px; justify-content:flex-end; margin-bottom:12px;">
+      <button id="btn-export" class="btn btn-outline" type="button">Exportar CSV</button>
+      <button id="btn-clear" class="btn btn-primary" type="button">Borrar todo</button>
+    </div>
+
+    <div class="table-wrap">
+      <table id="admin-table" class="table">
+        <thead>
+          <tr>
+            <th>Fecha</th>
+            <th>Nombre (contacto)</th>
+            <th>Email</th>
+            <th>Mensaje</th>
+            <th>Fan (nombre / ciudad)</th>
+            <th>Comentario fan</th>
+            <th>Foto (nombre)</th>
+          </tr>
+        </thead>
+        <tbody><!-- se llena por JS --></tbody>
+      </table>
+    </div>
+    <p style="color:var(--color-muted); margin-top:10px;">
+      *Estos datos se guardan <strong>solo en este navegador</strong> (LocalStorage).
+    </p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
