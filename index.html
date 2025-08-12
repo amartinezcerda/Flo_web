@@ -4,50 +4,62 @@
     <meta charset="UTF-8" />
     <title>La página web de la Flo</title>
 
-    <!-- Estilos globales -->
-    <link rel="stylesheet" href="style.css" />
+    <!-- Fuente moderna -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 
-    <!-- Estilos específicos para la página principal (opcional, puedes crear index.css si lo necesitas) -->
-    <!-- <link rel="stylesheet" href="index.css" /> -->
+    <!-- Estilos globales -->
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <header>
-      <div class="container header-flex">
-        <h1>Yo soy la Flo</h1>
-        <!-- Ajusta la ruta de la imagen si corresponde -->
-        <img src="imagenes/flo1.jpg" alt="Foto de Flo" class="flo-foto-header" />
-      </div>
-      <div class="container">
-        <h2>La dueña de casa</h2>
+
+    <!-- HERO moderno con CTAs (único lugar con botones) -->
+    <header class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="chip">La dueña de casa</span>
+          <h1>Flo, la reina del sofá</h1>
+          <p class="hero-sub">
+            Web de Flo con galería y formulario. Hecha con cariño mientras aprendemos HTML, CSS y JS.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./formulario.html">Escríbele a Flo 💌</a>
+            <a class="btn btn-outline" href="./galeria.html">Ver galería 📸</a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <img src="./imagenes/flo1.jpg" alt="Flo posando">
+        </div>
       </div>
     </header>
 
-    <section class="container">
+    <!-- Sección 1 -->
+    <section class="container section-card">
       <h3>Algo más sobre mí</h3>
       <p>
-        ¡Hola! Mi papá está aprendiendo a crear sitios web con HTML y CSS.
-        Es su primer proyecto, hecho desde cero con Visual Studio Code.
+        ¡Hola! Mi papá está aprendiendo a crear sitios web con HTML, CSS y JavaScript.
+        Este es nuestro primer proyecto, hecho con mucho cariño en Visual Studio Code.
       </p>
     </section>
 
-    <section class="container">
+    <!-- Sección 2 -->
+    <section class="container section-card">
       <h3>Soy una:</h3>
       <ul>
         <li>Mamona</li>
         <li>Fundida</li>
         <li>Regalona</li>
       </ul>
-      <p>
-        <a class="btn btn-outline" href="galeria.html">Ver galería 📸</a>
-        <a class="btn btn-primary" href="formulario.html">Escribirle a Flo 💌</a>
-      </p>
+      <!-- (Ya no repetimos botones aquí) -->
     </section>
 
     <footer>
-      <p>Mi correo es flo@casa40.cl</p>
+      <p>Mi correo es <strong>flo@casa40.cl</strong></p>
     </footer>
   </body>
 </html>
+
 
 
 

@@ -7,54 +7,63 @@
 </head>
 <body>
 
-  <header>
-    <div class="container">
-      <h1>Formulario de Flo 🐾</h1>
-      <p>
-        <a class="btn btn-outline" href="index.html">← Volver al inicio</a>
-      </p>
+<!-- Encabezado moderno para páginas internas -->
+<header class="page-header">
+  <div class="container title-row">
+    <h1>Escríbele a Flo 💌</h1>
+    <a class="btn btn-outline" href="./index.html">← Volver al inicio</a>
+  </div>
+</header>
+
+<section class="formulario-contenedor">
+  <form action="#" method="post" enctype="multipart/form-data">
+    <!-- Contacto -->
+    <h3>📬 Contacto</h3>
+    <div class="field-row">
+      <div>
+        <label for="nombre-contacto">Tu nombre</label>
+        <input type="text" id="nombre-contacto" name="nombre-contacto" required>
+      </div>
+      <div>
+        <label for="email-contacto">Tu correo electrónico</label>
+        <input type="email" id="email-contacto" name="email-contacto" required>
+      </div>
     </div>
-  </header>
+    <label for="mensaje-contacto">Mensaje para Flo</label>
+    <textarea id="mensaje-contacto" name="mensaje-contacto" rows="4" required></textarea>
 
-  <section class="formulario-contenedor">
-    <form action="#" method="post" enctype="multipart/form-data">
-      
-      <!-- Sección Contacto -->
-      <h3>📬 Contacto con el equipo de Flo</h3>
-      <label for="nombre-contacto">Tu nombre</label>
-      <input type="text" id="nombre-contacto" name="nombre-contacto" placeholder="Ej: Andrea" required>
+    <hr>
 
-      <label for="email-contacto">Tu correo electrónico</label>
-      <input type="email" id="email-contacto" name="email-contacto" placeholder="tucorreo@ejemplo.com" required>
+    <!-- Registro de fans -->
+    <h3>🐾 Registro de Fans</h3>
+    <div class="field-row">
+      <div>
+        <label for="nombre-fan">Nombre del fan</label>
+        <input type="text" id="nombre-fan" name="nombre-fan" required>
+      </div>
+      <div>
+        <label for="ciudad-fan">Ciudad / País</label>
+        <input type="text" id="ciudad-fan" name="ciudad-fan" required>
+      </div>
+    </div>
+    <label for="comentario-fan">Mensaje para el club</label>
+    <textarea id="comentario-fan" name="comentario-fan" rows="3"></textarea>
 
-      <label for="mensaje-contacto">Mensaje para Flo</label>
-      <textarea id="mensaje-contacto" name="mensaje-contacto" rows="4" placeholder="Escríbele algo lindo a Flo…" required></textarea>
+    <hr>
 
-      <hr>
+    <!-- Foto -->
+    <h3>📷 Comparte una foto</h3>
+    <label for="foto">Selecciona una imagen</label>
+    <input type="file" id="foto" name="foto" accept="image/*">
+    <img id="preview-foto" alt="Vista previa" style="display:none; max-width:180px; border-radius:10px; margin:8px 0;">
 
-      <!-- Sección Registro de Fans -->
-      <h3>🐾 Registro de Fans de Flo</h3>
-      <label for="nombre-fan">Nombre del fan</label>
-      <input type="text" id="nombre-fan" name="nombre-fan" placeholder="Tu nombre" required>
+    <div style="margin-top:14px;">
+      <button type="submit" class="btn btn-primary">Enviar a Flo</button>
+    </div>
+  </form>
+</section>
 
-      <label for="ciudad-fan">Ciudad / País</label>
-      <input type="text" id="ciudad-fan" name="ciudad-fan" placeholder="Ej: Valparaíso, Chile" required>
-
-      <label for="comentario-fan">Mensaje para el club</label>
-      <textarea id="comentario-fan" name="comentario-fan" rows="3" placeholder="¿Por qué te encanta Flo?"></textarea>
-
-      <hr>
-
-      <!-- Sección Subir Foto -->
-      <h3>📷 Comparte una foto con Flo</h3>
-      <label for="foto">Selecciona una imagen</label>
-      <input type="file" id="foto" name="foto" accept="image/*">
-      <img id="preview-foto" alt="Vista previa" style="display:none; max-width:180px; border-radius:10px; margin:8px 0;">
-
-
-      <button type="submit">Enviar a Flo</button>
-    </form>
-  </section>
-<script src="script.js"></script>
+<!-- recuerda que al final del body debe estar -->
+<script src="./script.js"></script>
 </body>
 </html>
